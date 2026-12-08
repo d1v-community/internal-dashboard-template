@@ -87,6 +87,16 @@ export type SiteConfig = {
     description: string;
     bullets: string[];
   };
+  login: {
+    eyebrow: string;
+    title: string;
+    description: string;
+    audience: string;
+    emailLabel: string;
+    emailPlaceholder: string;
+    emailHint: string;
+    trustPoints: string[];
+  };
   heroMetrics: SiteMetric[];
   showcase: {
     eyebrow: string;
@@ -213,6 +223,20 @@ export const SITE_CONFIG: SiteConfig = {
       "Add KPI, task, and audit models to the database",
       "Protect routes by staff role or paid workspace access",
       "Turn the placeholder surface into your live dashboard"
+    ]
+  },
+  "login": {
+    "eyebrow": "Staff access",
+    "title": "Enter the operations surface with the context your team actually uses.",
+    "description": "Sign in to review KPIs, approvals, and fresh operational states without a generic marketing detour.",
+    "audience": "Ops leads, finance admins, and internal decision-makers",
+    "emailLabel": "Work email",
+    "emailPlaceholder": "ops@company.com",
+    "emailHint": "Use the email tied to your staff seat or internal dashboard account.",
+    "trustPoints": [
+      "Internal users land on one secure entry instead of scattered admin routes.",
+      "Approval state, freshness, and role-aware access stay aligned to the same account.",
+      "The login surface already fits paid seats, managed reporting, or partner access."
     ]
   },
   "heroMetrics": [
